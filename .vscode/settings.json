@@ -1,0 +1,11 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "Retail Sales Database",
+            "database": "${workspaceFolder:RETAIL_SALES_SQL_PROJECT}/retail_sales.db"
+        }
+    ],
+    "sqltools.useNodeRuntime": true
+}
